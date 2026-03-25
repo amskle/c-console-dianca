@@ -1,0 +1,9 @@
+/home/paul/c-console-dianca/build/CMakeFiles/restaurant_system.dir
+/home/paul/c-console-dianca/build/CMakeFiles/run.dir
+/home/paul/c-console-dianca/build/CMakeFiles/clean-data.dir
+/home/paul/c-console-dianca/build/CMakeFiles/edit_cache.dir
+/home/paul/c-console-dianca/build/CMakeFiles/rebuild_cache.dir
+/home/paul/c-console-dianca/build/CMakeFiles/list_install_components.dir
+/home/paul/c-console-dianca/build/CMakeFiles/install.dir
+/home/paul/c-console-dianca/build/CMakeFiles/install/local.dir
+/home/paul/c-console-dianca/build/CMakeFiles/install/strip.dir

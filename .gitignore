@@ -1,0 +1,30 @@
+build/
+*.o
+*.exe
+restaurant_system
+
+# IDE 配置文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 数据文件（如果不想提交数据）
+data/*.dat
+backup/
+logs/
+
+# CMake 生成的文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# 备份文件
+*.backup
+*.bak
+
+# 系统文件
+.DS_Store
+Thumbs.db
